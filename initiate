@@ -1,0 +1,16 @@
+# Initialize the local git repository
+git init
+
+# Add your index.html file
+git add index.html
+
+# Commit the file with a message
+git commit -m "Initial commit: Add Haunted Inc events index.html"
+
+# Create a new GitHub repository online (if not done)
+# Then link your local repo to GitHub (replace <USERNAME> and <REPO_NAME> accordingly)
+git remote add origin https://github.com/<USERNAME>/<REPO_NAME>.git
+
+# Push your code to GitHub main branch
+git branch -M main
+git push -u origin main
